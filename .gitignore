@@ -1,0 +1,13 @@
+/APK Emulator/Uygulamalar/F-Droid.apk
+/APK Emulator/Uygulamalar/*-Test.apk
+/APK Emulator/AndroidTools/TestApkleriniDerle.ps1
+/APK Emulator/AndroidTools/src/com/basitapk/test/
+/AndroidManifest.xml
+/Mavi-Elma.apk
+/build.ps1
+/res/
+/src/
+*.jks
+*.keystore
+*.p12
+*.pfx
